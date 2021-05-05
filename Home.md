@@ -1,4 +1,4 @@
-### before updating this firmware, don't forget to update the screen firmware. Also to update the screen firmware the sd card must but formatted to 4K (4096) block size else the screen cannot read it. 
+### before updating this firmware, don't forget to update the screen firmware. Also to update the screen firmware the sd card must be formatted to 4K (4096) block size else the screen cannot read it. 
 
 ## Things I changed
 increased the BAUDRATE to 25000 (speed of communication between the computer and your controller board when connected via USB {octoprint})
